@@ -1,0 +1,15 @@
+# flyctl launch added from .idea/.idea.apidemo.dir/.idea/.gitignore
+# Default ignored files
+.idea/.idea.apidemo.dir/.idea/shelf
+.idea/.idea.apidemo.dir/.idea/workspace.xml
+# Rider ignored files
+.idea/.idea.apidemo.dir/.idea/contentModel.xml
+.idea/.idea.apidemo.dir/.idea/projectSettingsUpdater.xml
+.idea/.idea.apidemo.dir/.idea/.idea.apidemo.iml
+.idea/.idea.apidemo.dir/.idea/modules.xml
+# Editor-based HTTP Client requests
+.idea/.idea.apidemo.dir/.idea/httpRequests
+# Datasource local storage ignored files
+.idea/.idea.apidemo.dir/.idea/dataSources
+.idea/.idea.apidemo.dir/.idea/dataSources.local.xml
+fly.toml

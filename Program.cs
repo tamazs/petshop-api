@@ -1,0 +1,21 @@
+using apidemo;
+
+var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddOpenApiDocument();
+builder.Services.AddControllers();
+builder.Services.AddSingleton<MyFakeDb>();
+
+var app = builder.Build();
+
+app.UseCors(config => config.AllowAnyHeader()
+    .AllowAnyMethod()
+    .AllowAnyOrigin()
+    .SetIsOriginAllowed(_ => true));
+
+app.MapControllers();
+
+app.UseOpenApi();
+app.UseSwaggerUi();
+
+app.Run();
